@@ -11,3 +11,7 @@ data/
 
 # рабочие файлы: черновики, логи, бэкапы
 .work/
+
+hw4_students/digits.csv.gz
+hw4_students/*.pt
+hw4_students/*.pth
